@@ -1,4 +1,4 @@
-# UsageStatServer
+# usage-stat-server
 
 Collects Mac app usage into ClickHouse: which app was in front (with its window title),
 when nobody was at the Mac and why, and from that how often it was picked up.
