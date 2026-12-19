@@ -104,3 +104,7 @@ The server reloads the rules every 5 minutes and re-parses stored titles when th
 INSERT INTO usage_stats.title_rules (bundle_id, pattern) VALUES
     ('com.microsoft.VSCode', '^(?P<subject>.+?) — (?P<context>.+?)$');
 ```
+
+## License
+
+AGPL-3.0, see [LICENSE](LICENSE).
